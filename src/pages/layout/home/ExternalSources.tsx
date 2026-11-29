@@ -154,12 +154,13 @@ export default function ExternalSources() {
     <View
       style={{
         alignItems: 'center',
-        justifyContent: 'space-evenly',
+        justifyContent: 'space-between',
         flexDirection: 'row',
         width: '90%',
         flex: 1,
         flexWrap: 'wrap',
-        gap: sizeScale(7),
+        gap: sizeScale(10),
+        paddingTop: sizeScale(10),
       }}
     >
       {extSources.map((item: any, index: number) => {
@@ -191,7 +192,7 @@ export default function ExternalSources() {
                 backgroundColor: colors.secondary,
                 width: '48%',
                 borderRadius: sizeScale(8),
-                height: heightScale(screen.width * 0.25),
+                height: heightScale(50),
                 flexDirection: 'row',
                 justifyContent: 'center',
                 overflow: 'hidden',

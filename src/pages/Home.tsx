@@ -207,7 +207,6 @@ export default function Home() {
               paddingHorizontal: sizeScale(20),
               flexDirection: 'row',
               width: '100%',
-
               height: heightScale(60),
               justifyContent: 'space-between',
               alignItems: 'center',
@@ -847,7 +846,7 @@ export default function Home() {
           })}
         </View>
         <PermitCategories />
-        {true && (
+        {!true && (
           <View
             style={{
               width: '85%',

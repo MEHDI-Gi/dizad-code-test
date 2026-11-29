@@ -32,7 +32,7 @@ export default function Login({ navigation }: LoginProps) {
 
   const [isAuthProcessing, setIsAuthProcessing] = useState(false);
 
-  const title = 'رخصتي';
+  const title = 'DzaiRoad Code';
   const sub = 'تعليم قوانين المرور الجزائرية';
 
   const questCover = `${imgBase}/cover/qst.png`;
@@ -190,7 +190,7 @@ export default function Login({ navigation }: LoginProps) {
           }}
           colors={colors.gradient.primary}
         />
-        <View
+        {/* <View
           style={{
             width: screen.width,
             height: screen.width * 0.3,
@@ -224,17 +224,19 @@ export default function Login({ navigation }: LoginProps) {
               </View>
             )}
           />
-        </View>
+        </View> */}
 
         <View
           style={{
             flexDirection: 'column',
             width: '100%',
+            flex: 1,
+            backgroundColor: 'transparent',
             zIndex: 10,
             paddingHorizontal: sizeScale(30),
             paddingVertical: sizeScale(20),
-            justifyContent: 'flex-end',
-            alignItems: 'flex-end',
+            justifyContent: 'center',
+            alignItems: 'center',
             rowGap: sizeScale(10),
             overflow: 'hidden',
           }}
@@ -272,7 +274,7 @@ export default function Login({ navigation }: LoginProps) {
             zIndex: 1,
           }}
         >
-          <View
+          {/* <View
             style={{
               flexDirection: 'column',
               width: '100%',
@@ -332,7 +334,7 @@ export default function Login({ navigation }: LoginProps) {
                 )}
               </View>
             ))}
-          </View>
+          </View> */}
           <View
             style={{
               width: '100%',
@@ -393,7 +395,7 @@ export default function Login({ navigation }: LoginProps) {
                 <ActivityIndicator color="#ffffff" />
               )}
             </Pressable>
-            <Text
+            {/* <Text
               style={[
                 {
                   fontSize: sizeScale(13),
@@ -403,7 +405,7 @@ export default function Login({ navigation }: LoginProps) {
               ]}
             >
               continue with Google
-            </Text>
+            </Text> */}
           </View>
         </View>
         <CopyrightsFooter />

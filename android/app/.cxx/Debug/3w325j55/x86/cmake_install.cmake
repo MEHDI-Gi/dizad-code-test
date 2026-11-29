@@ -56,6 +56,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/mid/Desktop/dizad-code-test/android/app/.cxx/Debug/3w325j55/x86/rnscreens_autolinked_build/cmake_install.cmake")
   include("/home/mid/Desktop/dizad-code-test/android/app/.cxx/Debug/3w325j55/x86/RNSoundSpec_autolinked_build/cmake_install.cmake")
   include("/home/mid/Desktop/dizad-code-test/android/app/.cxx/Debug/3w325j55/x86/RNVectorIconsSpec_autolinked_build/cmake_install.cmake")
+  include("/home/mid/Desktop/dizad-code-test/android/app/.cxx/Debug/3w325j55/x86/RNCWebViewSpec_autolinked_build/cmake_install.cmake")
   include("/home/mid/Desktop/dizad-code-test/android/app/.cxx/Debug/3w325j55/x86/rnworklets_autolinked_build/cmake_install.cmake")
 
 endif()
