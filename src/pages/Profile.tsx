@@ -341,7 +341,7 @@ const Profile = () => {
   const settingsList = [
     {
       label:
-        `${texts.idNumberEdt}` + ` ${user?.user.slice(0, 15).toUpperCase()}`,
+        `-----`,
       condition: 'id',
       icon: 'id-card',
       //content-copy

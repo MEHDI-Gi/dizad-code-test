@@ -4,3 +4,10 @@ build/
 android/app/build/
 ios/build/
 *.log
+android/.gradle/
+
+# Tracked in private repo for multi-OS sync:
+# *.keystore
+# *.jks
+# key.properties
+# .env
